@@ -1,0 +1,6 @@
+#ifndef LSM_KEBAB_ENGINE_BLOOM_FILTER_H
+#define LSM_KEBAB_ENGINE_BLOOM_FILTER_H
+
+#include "bloom.h"
+
+#endif // LSM_KEBAB_ENGINE_BLOOM_FILTER_H

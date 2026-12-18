@@ -1,0 +1,6 @@
+#ifndef LSM_KEBAB_ENGINE_LSM_TREE_H
+#define LSM_KEBAB_ENGINE_LSM_TREE_H
+
+#include "lsm.h"
+
+#endif // LSM_KEBAB_ENGINE_LSM_TREE_H

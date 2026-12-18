@@ -1,0 +1,28 @@
+// src/main.c
+#include <stdio.h>
+#include <stdlib.h>
+#include <lsm.h>
+
+int main(int argc, char *argv[]) {
+    // Example of starting the LSM tree
+    lsm_tree_t *tree = lsm_tree_new();
+
+    if (tree == NULL) {
+        fprintf(stderr, "Failed to create LSM tree\n");
+        return 1;
+    }
+
+    // Example of adding data
+    lsm_tree_put(tree, "key1", "value1");
+
+    // Example of reading data
+    char *value = lsm_tree_get(tree, "key1");
+    if (value != NULL) {
+        printf("Value: %s\n", value);
+        free(value);
+    }
+
+    lsm_tree_free(tree);
+
+    return 0;
+}

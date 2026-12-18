@@ -1,0 +1,6 @@
+#include <gtest/gtest.h>
+
+TEST(TestSuite, TestExample) {
+    // Example test
+    ASSERT_TRUE(true);
+}

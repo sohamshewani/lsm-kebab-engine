@@ -1,0 +1,6 @@
+#ifndef LSM_KEBAB_ENGINE_WAL_MANAGER_H
+#define LSM_KEBAB_ENGINE_WAL_MANAGER_H
+
+#include "wal.h"
+
+#endif // LSM_KEBAB_ENGINE_WAL_MANAGER_H
